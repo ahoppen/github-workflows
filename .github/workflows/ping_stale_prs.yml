@@ -49,7 +49,8 @@ jobs:
         if: ${{ github.repository != 'swiftlang/github-workflows' }}
         uses: actions/checkout@v4
         with:
-          repository: swiftlang/github-workflows
+          repository: ahoppen/github-workflows
+          ref: notify-stale-prs
           path: github-workflows
       - name: Determine script-root path
         id: script_path
